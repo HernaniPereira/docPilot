@@ -1,7 +1,7 @@
 ---
 tags: [learning, ai, rag, project]
 created: 2026-11-20
-status: not-started
+status: in-progress
 ---
 
 # DocPilot: plan and architecture
@@ -20,7 +20,7 @@ You drop in PDFs, CSVs and Markdown, ask questions in a React chat, and get answ
 |---|---|---|---|
 | 0 | Foundations | 1 | ✅ |
 | 1 | Embeddings from scratch | 1–2 | ✅ |
-| 2 | Ingestion pipeline | 2–3 | ⬜ |
+| 2 | Ingestion pipeline | 2–3 | 🟨 |
 | 3 | Naive RAG + React chat | 3–4 | ⬜ |
 | 4 | Observability with Langfuse | 4–5 | ⬜ |
 | 5 | Evaluation | 5–6 | ⬜ |
