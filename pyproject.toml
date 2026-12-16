@@ -4,12 +4,15 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Hernani Pereira", email = "X367640@bcpcorp.net" }
+    { name = "Hernani Pereira" }
 ]
 requires-python = ">=3.13"
 dependencies = [
     "litellm>=1.110.2",
     "numpy>=2.5.5",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.9",
+    "pymupdf>=2.2",
     "python-dotenv>=1.2.4",
 ]
 
