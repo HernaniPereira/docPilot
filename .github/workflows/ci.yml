@@ -1,0 +1,28 @@
+name: CI
+
+# Quando corre: em qualquer PR e em cada push para o main (ex.: depois de um merge)
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest # VM nova e vazia em cada execução
+
+    steps:
+      # 1. Traz o código do repositório para a VM
+      - uses: actions/checkout@v7
+
+      # 2. Instala o uv; enable-cache guarda os pacotes entre execuções
+      - uses: astral-sh/setup-uv@v10
+        with:
+          enable-cache: true
+
+      # 3. Instala o Python (de .python-version) e as dependências exatamente como no uv.lock
+      - name: Install dependencies
+        run: uv sync --locked
+
+      # 4. Smoke test: o pacote instala e importa
+      - name: Import docpilot
+        run: uv run python -c "import docpilot"
